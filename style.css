@@ -1,0 +1,93 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#e4e4e4;
+}
+
+.container{
+    display:flex;
+    padding:30px;
+    gap:20px;
+    flex-wrap: wrap;
+}
+
+.sidebar{
+    width:240px;
+    background:rgb(255, 255, 255);  
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+    padding:12px 0;
+    cursor:pointer;
+}
+
+.main{
+    flex:1;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+.profile{
+    display:flex;
+    gap:20px;
+    align-items:center;
+}
+
+.profile:hover {
+    background-color: #e4e4e4;
+}
+
+.avatar{
+    width:80px;
+    height:90px;
+    background-color: #dddddd;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+    font-size:20px;
+}
+
+.password{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.btn{
+    margin-top:10px;
+    padding:8px 18px;
+    border:none;
+    border-radius:8px;
+    background:#2d8cff;
+    color:white;
+    cursor:pointer;
+}
+
+.outline{
+    background:white;
+    border:2px solid #2d8cff;
+    color:#2d8cff;
+}
+.outline:hover {
+    background-color: #e4e4e4;
+}
